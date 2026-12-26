@@ -188,7 +188,7 @@ macOS / Linux の場合は `python3 -B tools/build_offline_demo.py --out demo-ou
 | 2026-11-19 | 実サイトでの初回Baseline比較（限定承認）：Desktop・Mobileとも「変更なし」（差分0ピクセル）、ホスト側の確認84項目すべて成立 | 実測 |
 | 2026-11-20 | AWS-Bの停止期限を2026-11-27 12:00 JSTに設定し、5スタックで読み戻して確認（Lambdaが期限後のイベントを拒否、SchedulerのEndDate） | 実測 |
 | 2026-11-21 | AWS-B Lite Stage A：1実ページ＋一時fixtureで、障害検出・通知・再送・復旧通知、管理側セッション無効中の監視継続、ページ単位の停止を確認（正常観察は約74分、通知メール8通を利用者が確認）。Stage Bと6h／12h間隔は未実施・未検証 | 実測（Executor報告・ローカル保存記録で照合、USER確認） |
-| 2026-11-23 | AWS-B Lite Stage B：残り4ページをLiteへ移行（変更セットを確認してから各1回適用）。5ページで初回RUNとHeartbeatを確認。移行中にHeartbeat Alarmが6回OK⇄ALARM（落ち着くかはUNKNOWN）。停止期限は2026-11-27 12:00 JSTのまま | 実測（AWSの記録を読み戻し、ローカルに取り込み済み） |
+| 2026-11-23 | AWS-B Lite Stage B：残り4ページをLiteへ移行（変更セットを確認してから各1回適用）。5ページで初回RUNとHeartbeatを確認。移行中にHeartbeat Alarmが6回OK⇄ALARM（落ち着くかはUNKNOWN）。停止期限は2026-11-27 12:00 JSTのまま（実際には2026年11月23日に終了） | 実測（AWSの記録を読み戻し、ローカルに取り込み済み） |
 | 随時 | 変更あり／判定不能の判定、Desktop／Mobileの比較、履歴・出来事の表示 | 合成デモ・自動テスト |
 
 実測の生ログ・DynamoDBの出力・撮影画像は、アカウント情報などを含むためリポジトリには入れていません（ローカル保管）。
